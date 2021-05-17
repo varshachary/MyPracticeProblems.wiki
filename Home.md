@@ -6,3 +6,5 @@ Important Learnings:
 2)In order to find the median for an odd number we could use the following formula:(n+1)//2
 (II)Finding Highest altitude problem:
 Form an array to find the distance gained from each altitude value and easily return the max to find the highest altitude. :) or simply hold current_alt and max_alt variables alone instead of creating an altitude array
+(III)In morse code problem--Learnt about ord() function which basically returns the ASCII value of a character.
+Additionally, if there is an array of mapping for characters-a-Z, we could simply get the corresponding mapping for any character by obtaining the mapping[ord(letter_to_be_mapped)-ord('a')] assuming the mapping is present only for lowercase characters.
