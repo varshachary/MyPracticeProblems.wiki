@@ -9,3 +9,4 @@ Form an array to find the distance gained from each altitude value and easily re
 (C)In morse code problem--Learnt about ord() function which basically returns the ASCII value of a character.
 Additionally, if there is an array of mapping for characters-a-Z, we could simply get the corresponding mapping for any character by obtaining the mapping[ord(letter_to_be_mapped)-ord('a')] assuming the mapping is present only for lowercase characters.
 
+(D)While solving number of good pairs problem,learnt that If you know the counts of each element in the list, then the number of Identical pairs that can be generated for each element with a count of n is given as n*(n-1)/2, and Counter() function is used to find the count of each element-return type dictionary.
